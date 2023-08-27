@@ -9,5 +9,5 @@ Each Area have their own talk options. (Some have one or two while others will h
 - ***Secrets will not make a sound***
 
 # Return to ...
-This button will change its name if you have a different room but the default is Spaceroom
-This will take you back to the Spaceroom and you'll be able to enjoy MAS once again
+- This button will change its name if you have a different room but the default is Spaceroom
+- This will take you back to the Spaceroom and you'll be able to enjoy MAS once again
