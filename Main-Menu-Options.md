@@ -9,6 +9,8 @@ This button will enter you in the mod
 - Hard Reset: Will reset story progress and other major events
 - Soft Resets: Will reset Monika's introduction and other minor events
 
+***NO THESE DON'T DELETE YOUR MAS PROGRESS***
+
 ## Github
 Will send you to the GitHub, duh
 
