@@ -1,4 +1,3 @@
-# Ideas/Future plans
 - Day and Night system (depends because of art limitations)
 - Special only available during special days
 - 1 custom CG
