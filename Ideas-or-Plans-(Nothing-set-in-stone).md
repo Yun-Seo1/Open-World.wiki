@@ -12,5 +12,5 @@
 
 
 
-- More python stuff in the background (just a personal reminder)
+- Getting better at Python and RenPy
  
